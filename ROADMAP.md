@@ -1,55 +1,52 @@
 # Roadmap
 
-V1 covers the core of an EM's week. These are candidates for later versions. Open an issue to vote for one, or to suggest something missing.
+Open an issue to vote for a topic or suggest something missing. Open questions for the next version are in [QUESTIONS.md](QUESTIONS.md).
 
 ## Candidate guides
 
 ### People and team
-- **Onboarding new hires:** 30/60/90 plans, onboarding docs from the codebase, a "first week" buddy guide
-- **Career ladders and leveling:** mapping work to level expectations, writing level guides
-- **Promotions:** sponsoring someone, writing the case, calibration prep
-- **Underperformance and PIPs:** documentation, clear expectations, and where AI must stay out
-- **Team health and burnout:** pulse surveys, spotting overload in on-call and ticket data
-- **Recognition:** writing specific, timely kudos
-- **Offboarding and knowledge transfer:** capturing what someone knows before they leave
-- **Managing managers / first-time EM transition**
+- **Managing managers:** coaching new EMs, skip-level systems, manager calibration
+- **Remote and distributed teams:** async rituals, time zones, written culture
+- **Reorgs and team design:** team topologies, ownership maps, communicating a reorg
+- **Layoffs and difficult org changes:** what AI should and shouldn't touch
+- **Interns and early-career programs**
+- **Diversity, equity and inclusion in day-to-day management:** fair assignment of high-visibility work, meeting dynamics
 
 ### Planning and strategy
-- **Quarterly planning and OKRs:** drafting OKRs, checking they're measurable, roadmap narratives
-- **Capacity planning:** on-call load, KTLO vs project work, headcount cases
-- **Tech debt cases:** turning debt into a business argument
-- **Budget and vendor evaluation:** comparing tools, writing procurement justifications
-- **Reorgs and team design:** team topologies, ownership maps
+- **Engineering strategy docs:** writing a multi-year technical strategy
+- **Budget and cloud cost management (FinOps):** spend analysis, forecasting, chargeback
+- **Build vs buy decisions**
+- **Program management across many teams:** dependency tracking, RAID logs
 
 ### Communication
-- **Presentations and slide decks:** from one-pager to deck
-- **All-hands and team announcements**
-- **Writing for executives vs. engineers:** the same news, two ways
-- **Cross-team alignment and negotiation**
-- **Customer-facing communication:** security advisories, release notes
+- **Writing for executives vs engineers:** the same news, two ways, with worked examples
+- **Internal newsletters and team brand**
+- **Conference talks and external writing:** CFP abstracts, blog posts, approval for publication
 
-### Security-specific (from the cybersecurity EM seat)
-- **Vulnerability management:** triage, SLA tracking, exec reporting on risk
-- **Threat modeling with AI:** STRIDE sessions, data flow diagrams
-- **Compliance and audit evidence:** SOC 2 / ISO 27001 evidence collection, control narratives
-- **Security questionnaires:** answering customer questionnaires from a knowledge base
+### Security-specific
 - **Detection engineering management:** coverage maps (e.g. MITRE ATT&CK), alert quality metrics
-- **Tabletop exercises:** generating realistic scenarios and injects
-- **Evaluating AI tools for security risk:** a vendor review checklist
+- **Security champions programs:** recruiting, training, and measuring champions in other teams
+- **Pentest and bug bounty management:** scoping, triage, payouts, communicating findings
+- **Insider risk and access reviews:** quarterly access review workflows
+- **Regulatory change tracking:** summarizing new regulations for the team (e.g. AI and privacy laws)
+- **Security awareness content:** phishing simulations and training that people don't hate
 
 ### Tooling
-- **Reusable assets:** packaging prompts as Claude Skills, Custom GPTs, or Copilot instructions
-- **MCP connectors:** safely connecting AI tools to Jira, Slack, GitHub, Google Drive
-- **Spreadsheets and data analysis:** headcount, budget, and metrics analysis
+- **Reusable assets:** packaging prompts as Claude Skills, Custom GPTs, Copilot instructions, or slash commands
+- **MCP connectors:** safely connecting AI tools to Jira, Slack, GitHub, Google Drive, Confluence
 - **Personal knowledge base:** searchable notes across 1:1s, decisions, and docs
-- **Calendar and inbox triage**
+- **Calendar and inbox triage:** focus time, meeting declines, email drafting
+- **Voice and dictation workflows:** capturing thoughts between meetings
 
 ### Repo improvements
 - A `prompts/` folder with every prompt as a standalone file for easy copying
 - Worked examples with before/after for each guide
-- A starter dashboard and Slack bot as runnable code in `examples/`
+- A runnable starter dashboard and Slack bot in `examples/`
+- A starter "manager operating system" template repo
+- A license (CC BY 4.0 suggested for content)
 - Translations
 
 ## Versions
 
+- **V2** (December 2026): 23 new guides, including manager operating system, triage, OKRs, capacity, tech debt, careers, underperformance, team health, a security leadership section (vuln management, threat modeling, compliance, tabletops), mentoring in the AI era, and managing teams that ship AI features
 - **V1** (December 2026): foundations, security & privacy, and 14 practice guides

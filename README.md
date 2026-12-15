@@ -24,41 +24,68 @@ Prompts are tool-agnostic. They work in Claude, ChatGPT, Gemini, Copilot, or wha
 ### Start here
 | # | Guide | What you get |
 |---|---|---|
-| 00 | [Foundations](guides/00-foundations/) | The habits that make every other guide work: context packs, the draft-critique-edit loop, verification |
-| 01 | [Security & privacy](guides/01-security-and-privacy/) | What can and can't go into an AI tool, redaction, approved tools, agent permissions, prompt injection |
+| 00 | [Foundations](guides/00-foundations/) | Context packs, the draft-critique-edit loop, verification |
+| 01 | [Security & privacy](guides/01-security-and-privacy/) | What can go into an AI tool, redaction, agent permissions, prompt injection |
+| 16 | [Your manager operating system](guides/16-manager-operating-system/) | A private repo of notes plus `/morning`, `/prep`, `/evening`, `/retro` commands |
+| 17 | [Request triage & daily briefing](guides/17-triage-and-daily-briefing/) | Sweep Slack, email and Jira into a short, prioritized daily brief |
 
 ### Planning and execution
 | # | Guide | What you get |
 |---|---|---|
-| 02 | [Jira planning](guides/02-jira-planning/) | Turning asks into epics and tickets, acceptance criteria, status hygiene, bulk edits, JQL |
-| 13 | [Incidents & postmortems](guides/13-incidents-and-postmortems/) | Timelines, blameless postmortems, stakeholder updates during an incident |
-| 14 | [Meetings & notes](guides/14-meetings-and-notes/) | Agendas, notes to decisions and action items, weekly self-review |
+| 02 | [Jira planning](guides/02-jira-planning/) | Epics, tickets, acceptance criteria, status hygiene, bulk edits, JQL |
+| 19 | [OKRs & quarterly planning](guides/19-okrs-and-quarterly-planning/) | Outcome-based OKRs, "not doing" lists, roadmap narratives |
+| 20 | [Capacity & headcount](guides/20-capacity-and-headcount/) | Capacity from historical data, headcount cases |
+| 21 | [Making the case for tech debt](guides/21-tech-debt-business-case/) | Finding debt, quantifying it, and selling it to leadership |
+| 13 | [Incidents & postmortems](guides/13-incidents-and-postmortems/) | Stakeholder updates, timelines, blameless postmortems |
+| 14 | [Meetings & notes](guides/14-meetings-and-notes/) | Agendas, notes to decisions and actions, weekly self-review |
+| 32 | [Metrics & data analysis](guides/32-metrics-and-data-analysis/) | Analyzing exports with code, metric definitions, avoiding misuse |
 
 ### Communication up and out
 | # | Guide | What you get |
 |---|---|---|
-| 03 | [Reporting to your director](guides/03-reporting-to-your-director/) | Weekly status, risk flags, the "bottom line up front" format, skip-level prep |
-| 04 | [One-pagers & decision docs](guides/04-one-pagers-and-decision-docs/) | One-pagers, proposals, ADRs, and having AI attack your own doc |
-| 05 | [Hard messages & tone](guides/05-hard-messages-and-tone/) | Delivering bad news, saying no, de-escalating, without losing the message |
+| 03 | [Reporting to your director](guides/03-reporting-to-your-director/) | Bottom-line-up-front status, escalations, skip-level prep |
+| 04 | [One-pagers & decision docs](guides/04-one-pagers-and-decision-docs/) | One-pagers, ADRs, red-teaming your own doc |
+| 05 | [Hard messages & tone](guides/05-hard-messages-and-tone/) | Bad news, saying no, de-escalating, without losing the message |
+| 29 | [Presentations & all-hands](guides/29-presentations-and-all-hands/) | Storylines, decks, Q&A rehearsal, demo scripts |
+| 34 | [Stakeholders & cross-team alignment](guides/34-stakeholders-and-cross-team-alignment/) | Stakeholder maps, negotiation prep, dependency agreements, RFCs |
+| 37 | [Release notes & customer comms](guides/37-release-notes-and-customer-comms/) | Changelogs, customer notes, security advisories, deprecations |
 
 ### People
 | # | Guide | What you get |
 |---|---|---|
-| 06 | [Performance evaluations](guides/06-performance-evaluations/) | Evidence gathering, drafting, bias checks, promo packets |
-| 07 | [1:1s & coaching](guides/07-one-on-ones-and-coaching/) | 1:1 prep, growth plans, practicing hard conversations with a role-play |
-| 12 | [Hiring & interviewing](guides/12-hiring-and-interviewing/) | Job descriptions, interview loops, rubrics, debrief synthesis, and where AI must stay out |
+| 06 | [Performance evaluations](guides/06-performance-evaluations/) | Evidence gathering, drafting, bias checks |
+| 07 | [1:1s & coaching](guides/07-one-on-ones-and-coaching/) | 1:1 prep, growth plans, role-playing hard conversations |
+| 12 | [Hiring & interviewing](guides/12-hiring-and-interviewing/) | JDs, loops, rubrics, and where AI must stay out |
+| 18 | [Onboarding new hires](guides/18-onboarding-new-hires/) | 30/60/90 plans, codebase tours, good first tickets |
+| 22 | [Career growth & promotions](guides/22-career-growth-and-promotions/) | Gap maps, stretch work, promotion cases, career ladders |
+| 23 | [Underperformance & improvement plans](guides/23-underperformance-and-pips/) | Early clear feedback, HR-first plans, language checks |
+| 24 | [Team health & burnout](guides/24-team-health-and-burnout/) | On-call load, work concentration, pulse surveys |
+| 31 | [Mentoring in the AI era](guides/31-mentoring-in-the-ai-era/) | Keeping juniors learning, "explain your PR", tutor-mode prompts |
+| 33 | [Offboarding & knowledge transfer](guides/33-offboarding-and-knowledge-transfer/) | Ownership maps, knowledge interviews, handoff docs |
+| 35 | [Taking over a team](guides/35-new-team-or-new-manager/) | Listening tours, history summaries, first 90 days |
+| 36 | [Recognition & kudos](guides/36-recognition-and-kudos/) | Weekly recognition sweeps, specific kudos, fairness checks |
 
 ### Technical oversight
 | # | Guide | What you get |
 |---|---|---|
-| 08 | [PR review & learning code review](guides/08-pr-review-and-learning-code-review/) | Reviewing PRs in unfamiliar code, learning to review, team review health |
-| 09 | [Sequence diagrams & architecture](guides/09-sequence-diagrams-and-architecture/) | Mermaid sequence diagrams from code, architecture overviews, verifying them |
+| 08 | [PR review & learning code review](guides/08-pr-review-and-learning-code-review/) | Reviewing unfamiliar code, a 30-day learning plan, review health |
+| 09 | [Sequence diagrams & architecture](guides/09-sequence-diagrams-and-architecture/) | Mermaid diagrams from code, and verifying them |
+| 38 | [Managing teams that ship AI features](guides/38-managing-teams-that-ship-ai-features/) | Eval sets, cost budgets, LLM security, model change management |
+
+### Security leadership
+| # | Guide | What you get |
+|---|---|---|
+| 25 | [Vulnerability management & risk reporting](guides/25-vulnerability-management-reporting/) | Grouping findings, SLA reports, exec risk summaries |
+| 26 | [Threat modeling](guides/26-threat-modeling/) | Data flow diagrams, STRIDE passes, abuse cases, LLM threats |
+| 27 | [Compliance, audits & questionnaires](guides/27-compliance-audits-and-questionnaires/) | Cited questionnaire answers, control narratives, evidence gaps |
+| 28 | [Tabletop exercises](guides/28-tabletop-exercises/) | Tailored scenarios, live injects, after-action reports |
 
 ### Building your own tools
 | # | Guide | What you get |
 |---|---|---|
 | 10 | [Local dashboards](guides/10-local-dashboards/) | Small local apps that pull Jira/GitHub data into one view |
 | 11 | [Slack bots](guides/11-slack-bots/) | Reminders, digests, and triage bots, built safely |
+| 30 | [Vendor & AI tool evaluation](guides/30-vendor-and-ai-tool-evaluation/) | Requirements, comparisons, AI vendor security reviews, TCO |
 
 ### Leading the change
 | # | Guide | What you get |
@@ -77,11 +104,11 @@ These hold across every guide:
 
 ## Roadmap and contributing
 
-V1 is a starting point. See [ROADMAP.md](ROADMAP.md) for topics queued for later versions and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a guide.
+See [ROADMAP.md](ROADMAP.md) for topics queued for later versions and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a guide.
 
 ## Further reading
 
-Sources that informed V1:
+Sources that informed this playbook:
 
 - [AI in the Engineering Manager Workflow: What Actually Helps, What Quietly Breaks](https://resources.rework.com/guides/engineering-manager-playbooks/ai-in-em-workflow) (Rework)
 - [Best practices for AI-assisted performance evaluations](https://www.wga.com/news/best-practices-ai-assisted-performance-evaluations-how-managers-can-use-it-well-and-avoid-the-traps/)
@@ -89,3 +116,8 @@ Sources that informed V1:
 - [How engineering managers can use GenAI](https://leaddev.com/management/how-engineering-managers-can-use-genai) (LeadDev)
 - [8 AI workflows that fix engineering manager bottlenecks](https://www.augmentcode.com/guides/8-ai-workflows-that-actually-fix-engineering-manager-bottlenecks) (Augment Code)
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)
+- [I copied a prompt and built a management system in a week](https://www.thoughtbot.com/blog/i-copied-a-prompt-and-built-a-management-system-in-a-week) (thoughtbot)
+- [Claude Code for engineering manager productivity](https://chase-seibert.github.io/blog/2026/02/08/claude-code-engineering-manager-productivity.html) (Chase Seibert)
+- [Useful AI skills for engineering leaders](https://cate.blog/2026/06/09/useful-ai-skills-for-engineering-leaders/) (Cate Huston)
+- [EM and AI: how LLMs change engineering management in 2026](https://www.techinterview.org/post/3233475304/em-and-ai-how-llms-change-engineering-management-2026/)
+- [Why most tabletop exercises fail and what an AI version has to get right](https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/) (Stack Overflow)
