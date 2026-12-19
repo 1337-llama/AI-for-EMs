@@ -22,6 +22,8 @@ Small Slack bots remove a surprising amount of EM toil: nudging stale PRs, posti
 
 Start at the top.
 
+**Check what's built in first.** Slack AI recaps, Workflow Builder, and your company's existing bots may already do the job with no tokens to manage. Build your own when you need data Slack can't see (Jira, GitHub, on-call) or a format it won't produce.
+
 ## Workflow
 
 1. **Check policy.** Many orgs require Slack app approval. Ask your Slack admins first.

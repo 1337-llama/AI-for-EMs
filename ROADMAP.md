@@ -32,20 +32,21 @@ Open an issue to vote for a topic or suggest something missing. Open questions f
 - **Security awareness content:** phishing simulations and training that people don't hate
 
 ### Tooling
-- **Reusable assets:** packaging prompts as Claude Skills, Custom GPTs, Copilot instructions, or slash commands
+- **Reusable assets:** packaging prompts as skills, Gems, `AGENTS.md`/`GEMINI.md` instructions, or slash commands (voice skills are covered in guide 39)
 - **MCP connectors:** safely connecting AI tools to Jira, Slack, GitHub, Google Drive, Confluence
 - **Personal knowledge base:** searchable notes across 1:1s, decisions, and docs
 - **Calendar and inbox triage:** focus time, meeting declines, email drafting
 - **Voice and dictation workflows:** capturing thoughts between meetings
 
 ### Repo improvements
-- A `prompts/` folder with every prompt as a standalone file for easy copying
 - Worked examples with before/after for each guide
 - A runnable starter dashboard and Slack bot in `examples/`
 - A starter "manager operating system" template repo
 - Translations
 
 ## Versions
+
+- **V2.1** (December 2026): audience widened to all software and IT EMs; new guide 39 on building a personal voice skill; `prompts/` folder with all prompts; Jira Cloud and Data Center coverage; director reporting now covers engineering signals, wins and losses, risks, blockers, asks, and shout-outs; tool-neutral guides naming Claude, Codex, Gemini, Slack AI, Rovo, and Notion AI
 
 - **V2** (December 2026): 23 new guides, including manager operating system, triage, OKRs, capacity, tech debt, careers, underperformance, team health, a security leadership section (vuln management, threat modeling, compliance, tabletops), mentoring in the AI era, and managing teams that ship AI features
 - **V1** (December 2026): foundations, security & privacy, and 14 practice guides

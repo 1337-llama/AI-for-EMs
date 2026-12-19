@@ -14,7 +14,7 @@ A sequence diagram is the fastest way for an EM to understand how a request move
 
 - **Mermaid** renders natively in GitHub markdown, many wikis, and Jira/Confluence plugins. Write diagrams as code so they live next to the system and are easy to update.
 - **PlantUML** is an alternative with more layout control.
-- An **agentic coding tool** (Claude Code, Copilot agent mode, Cursor, etc.) can read the repo and trace calls itself, which is far more accurate than pasting snippets into chat.
+- An **agentic coding tool** (Claude Code, Codex, Gemini CLI, Copilot agent mode, Cursor, etc.) can read the repo and trace calls itself, which is far more accurate than pasting snippets into chat.
 
 ## Workflow
 
