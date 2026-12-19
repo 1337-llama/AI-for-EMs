@@ -21,5 +21,5 @@ Questions for the maintainer (and any contributing EM) whose answers would make 
 12. How do you handle mentoring juniors who lean heavily on AI? Any rules or rituals that worked?
 13. What's the best hard message you've had to deliver, and what did you learn about tone? (sanitized)
 14. Should the repo include worked before/after examples for each guide, a `prompts/` folder, or runnable code first?
-15. Which license do you want: CC BY 4.0 for the guides (others can reuse with credit) and MIT for any code?
+15. ~~Which license do you want: CC BY 4.0 for the guides (others can reuse with credit) and MIT for any code?~~ **Resolved:** CC BY 4.0 for the guides ([LICENSE](LICENSE)) and MIT for code and copy-paste prompts. See the License section of the [README](README.md#license).
 16. Who is the main audience: security EMs specifically, or all EMs with a security flavor? This affects how many security-specific guides to add.

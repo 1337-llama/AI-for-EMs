@@ -43,7 +43,6 @@ Open an issue to vote for a topic or suggest something missing. Open questions f
 - Worked examples with before/after for each guide
 - A runnable starter dashboard and Slack bot in `examples/`
 - A starter "manager operating system" template repo
-- A license (CC BY 4.0 suggested for content)
 - Translations
 
 ## Versions
