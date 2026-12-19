@@ -106,6 +106,12 @@ These hold across every guide:
 
 See [ROADMAP.md](ROADMAP.md) for topics queued for later versions and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a guide.
 
+## License
+
+The guides and other written content are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them for any purpose, including commercially, as long as you give credit and link back to this repo.
+
+Code snippets, prompts meant to be copied, and any future code examples are also available under the [MIT License](https://opensource.org/license/mit), so you can drop them into your own scripts, bots, and tools under the more permissive terms developers expect.
+
 ## Further reading
 
 Sources that informed this playbook:
