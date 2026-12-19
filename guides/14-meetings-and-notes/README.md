@@ -2,6 +2,8 @@
 
 EMs spend much of their week in meetings. AI helps you run fewer, shorter, better ones, and turn the ones you have into decisions and action items instead of forgotten notes.
 
+Many note tools now have AI built in (for example Notion AI meeting notes, or AI recaps in your video tool and Slack huddles). Use them for capture if your policy allows, then use the prompts below to turn raw notes into decisions and actions, and put them through your [voice skill](../39-writing-in-your-own-voice/) before you send a recap under your name.
+
 ## Prompts
 
 ### Agenda

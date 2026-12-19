@@ -1,6 +1,6 @@
 # 13 · Incidents & postmortems
 
-For a cybersecurity or platform team, incidents are where an EM's communication matters most. AI can keep stakeholder updates flowing during an incident and turn a messy timeline into a clear, blameless postmortem afterward. Incident data is often **Restricted**: follow your incident response policy on which tools can see it.
+For any team that runs production systems, and especially security and platform teams, incidents are where an EM's communication matters most. AI can keep stakeholder updates flowing during an incident and turn a messy timeline into a clear, blameless postmortem afterward. Incident data is often **Restricted**: follow your incident response policy on which tools can see it.
 
 ## During an incident
 

@@ -18,6 +18,8 @@ Write a short team agreement and revisit it quarterly. A starting point:
   with {{tool}}, reviewed by me").
 - **Sensitive areas:** auth, crypto, secrets, permissions, and data deletion changes
   require review by {{qualified reviewer}} regardless of how they were written.
+- **Voice:** anything sent under your name should sound like you. Build a
+  [voice skill](../39-writing-in-your-own-voice/) rather than shipping generic AI text.
 - **Learning:** share a prompt or workflow that worked in #{{channel}} or our repo.
 ```
 
@@ -45,7 +47,7 @@ Compare before/after over a quarter, not a week. Survey frameworks like DORA and
 
 ## 4. Policy partners
 
-Work with security, legal, and procurement rather than around them. As a security-minded EM, you can help shape a policy that is safe and still useful: approved tools for each data class, connector scopes, logging, and a fast path to evaluate new tools.
+Work with security, legal, and procurement rather than around them. Whatever your domain, you can help shape a policy that is safe and still useful: approved tools for each data class, connector scopes, logging, usage quotas, and a fast path to evaluate new tools. If your policy is already permissive, your job shifts to team norms and spending tokens where they pay off.
 
 ## Prompts
 

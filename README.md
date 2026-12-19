@@ -1,14 +1,14 @@
 # AI for Engineering Managers
 
-A practical playbook for engineering managers who use AI for the *management* side of the job: planning, reporting, people, communication, and keeping a hand on the code without writing most of it.
+A practical playbook for engineering managers in software and IT who use AI for the *management* side of the job: planning, reporting, people, communication, and keeping a hand on the code without writing most of it.
 
 Most AI material for engineers is about writing code faster. This repo is about everything else an EM does in a week: turning a vague ask into Jira epics, writing the status update your director actually reads, drafting a review that is fair and specific, softening a hard message without burying it, reviewing a PR in a codebase you don't know well, and building small tools (dashboards, Slack bots) that save you hours.
 
-It was written from the seat of an engineering manager in **cybersecurity**, so it takes data handling seriously. The practices apply to any engineering team.
+It's written for **any EM in the software or IT industry**: product engineering, platform, infrastructure, data, IT, or security. The author manages a security team, so the playbook takes data handling seriously and includes a [security leadership](#security-leadership) section, but security is one section, not the theme. Everything else applies to any engineering team.
 
 ## How to use this repo
 
-1. Read [Foundations](guides/00-foundations/) and [Security & privacy](guides/01-security-and-privacy/) first. Everything else builds on them.
+1. Read [Foundations](guides/00-foundations/), [Security & privacy](guides/01-security-and-privacy/), and [Writing in your own voice](guides/39-writing-in-your-own-voice/) first. Everything else builds on them.
 2. Jump to the guide for the task in front of you. Each guide has the same shape:
    - **When to use it** and when not to
    - **Workflow**: the steps, in order
@@ -16,8 +16,21 @@ It was written from the seat of an engineering manager in **cybersecurity**, so 
    - **Pitfalls**: what goes wrong
    - **Checklist**: what to verify before anything leaves your hands
 3. Adapt the prompts. They are starting points, not scripture.
+4. Just need a prompt? Every prompt from every guide is also in [`prompts/`](prompts/), one file per guide, ready to copy.
 
-Prompts are tool-agnostic. They work in Claude, ChatGPT, Gemini, Copilot, or whatever your company has approved. Where a workflow needs an agentic coding tool (for example Claude Code or Copilot agent mode) the guide says so.
+### Tools
+
+The prompts are tool-neutral. The workflows were built and tested with:
+
+- **General assistants:** Claude, ChatGPT/Codex, and Gemini
+- **Agentic coding tools:** Claude Code, Codex, and Gemini CLI, for anything that reads a repo, runs code on data, or builds a dashboard or bot
+- **AI inside the apps you already use:** Slack AI, Atlassian Rovo (Jira and Confluence), and Notion AI. These are often the fastest option for summaries, recaps, and search, because the data is already there.
+
+Where a guide needs a specific kind of tool, it says so.
+
+### Check your company's AI policy first
+
+AI policies vary widely. Some companies allow almost any model for almost any work, with token quotas as the main limit. Others approve one tool for a narrow set of data. The guides assume you know which tools are approved for which data, and they still hold you to careful handling of people data, secrets, and security data even where the policy is permissive. See [Security & privacy](guides/01-security-and-privacy/).
 
 ## Topic index
 
@@ -26,24 +39,25 @@ Prompts are tool-agnostic. They work in Claude, ChatGPT, Gemini, Copilot, or wha
 |---|---|---|
 | 00 | [Foundations](guides/00-foundations/) | Context packs, the draft-critique-edit loop, verification |
 | 01 | [Security & privacy](guides/01-security-and-privacy/) | What can go into an AI tool, redaction, agent permissions, prompt injection |
+| 39 | [Writing in your own voice](guides/39-writing-in-your-own-voice/) | A personal voice skill built from your own Slack messages, so drafts need light edits, not rewrites |
 | 16 | [Your manager operating system](guides/16-manager-operating-system/) | A private repo of notes plus `/morning`, `/prep`, `/evening`, `/retro` commands |
 | 17 | [Request triage & daily briefing](guides/17-triage-and-daily-briefing/) | Sweep Slack, email and Jira into a short, prioritized daily brief |
 
 ### Planning and execution
 | # | Guide | What you get |
 |---|---|---|
-| 02 | [Jira planning](guides/02-jira-planning/) | Epics, tickets, acceptance criteria, status hygiene, bulk edits, JQL |
+| 02 | [Jira planning](guides/02-jira-planning/) | Epics, tickets, acceptance criteria, bulk edits, JQL, Jira Cloud vs Data Center, Rovo |
 | 19 | [OKRs & quarterly planning](guides/19-okrs-and-quarterly-planning/) | Outcome-based OKRs, "not doing" lists, roadmap narratives |
 | 20 | [Capacity & headcount](guides/20-capacity-and-headcount/) | Capacity from historical data, headcount cases |
 | 21 | [Making the case for tech debt](guides/21-tech-debt-business-case/) | Finding debt, quantifying it, and selling it to leadership |
 | 13 | [Incidents & postmortems](guides/13-incidents-and-postmortems/) | Stakeholder updates, timelines, blameless postmortems |
 | 14 | [Meetings & notes](guides/14-meetings-and-notes/) | Agendas, notes to decisions and actions, weekly self-review |
-| 32 | [Metrics & data analysis](guides/32-metrics-and-data-analysis/) | Analyzing exports with code, metric definitions, avoiding misuse |
+| 32 | [Metrics & data analysis](guides/32-metrics-and-data-analysis/) | Weekly engineering signals from Jira and GitHub, analysis in code, avoiding misuse |
 
 ### Communication up and out
 | # | Guide | What you get |
 |---|---|---|
-| 03 | [Reporting to your director](guides/03-reporting-to-your-director/) | Bottom-line-up-front status, escalations, skip-level prep |
+| 03 | [Reporting to your director](guides/03-reporting-to-your-director/) | Engineering signals, wins and losses, risks, blockers, asks, and shout-outs in one BLUF update |
 | 04 | [One-pagers & decision docs](guides/04-one-pagers-and-decision-docs/) | One-pagers, ADRs, red-teaming your own doc |
 | 05 | [Hard messages & tone](guides/05-hard-messages-and-tone/) | Bad news, saying no, de-escalating, without losing the message |
 | 29 | [Presentations & all-hands](guides/29-presentations-and-all-hands/) | Storylines, decks, Q&A rehearsal, demo scripts |
@@ -73,6 +87,9 @@ Prompts are tool-agnostic. They work in Claude, ChatGPT, Gemini, Copilot, or wha
 | 38 | [Managing teams that ship AI features](guides/38-managing-teams-that-ship-ai-features/) | Eval sets, cost budgets, LLM security, model change management |
 
 ### Security leadership
+
+For security EMs, and for any EM whose team owns services that get scanned, audited, or attacked.
+
 | # | Guide | What you get |
 |---|---|---|
 | 25 | [Vulnerability management & risk reporting](guides/25-vulnerability-management-reporting/) | Grouping findings, SLA reports, exec risk summaries |
@@ -97,10 +114,11 @@ Prompts are tool-agnostic. They work in Claude, ChatGPT, Gemini, Copilot, or wha
 These hold across every guide:
 
 1. **You own the output.** AI drafts; you decide, edit, and sign. Nothing goes to a person with your name on it that you haven't read line by line.
-2. **Evidence in, evidence out.** Feed real facts (tickets, PRs, notes). Never let the model fill gaps with plausible fiction, especially about people.
-3. **Protect the data.** Know your company's approved tools and data classes. People data and security data are the two most sensitive things an EM touches. See [Security & privacy](guides/01-security-and-privacy/).
-4. **Human words for human moments.** AI can help you prepare for a hard conversation. It should not have the conversation for you.
-5. **Automate the toil, not the judgment.** Status rollups, ticket hygiene, and summaries are great targets. Ratings, hiring decisions, and prioritization calls are yours.
+2. **Sound like yourself.** Teach the AI your voice once, so what you send reads like you wrote it. Generic AI text costs you trust and editing time.
+3. **Evidence in, evidence out.** Feed real facts (tickets, PRs, notes). Never let the model fill gaps with plausible fiction, especially about people.
+4. **Protect the data.** Know your company's approved tools and data classes; policies differ a lot between companies. People data and security data are the two most sensitive things an EM touches. See [Security & privacy](guides/01-security-and-privacy/).
+5. **Human words for human moments.** AI can help you prepare for a hard conversation. It should not have the conversation for you.
+6. **Automate the toil, not the judgment.** Status rollups, ticket hygiene, and summaries are great targets. Ratings, hiring decisions, and prioritization calls are yours.
 
 ## Roadmap and contributing
 

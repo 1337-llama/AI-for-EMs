@@ -1,6 +1,6 @@
 # 02 · Jira planning
 
-Turning a vague ask into a clean plan is one of the highest-leverage uses of AI for an EM. This guide covers epics, tickets, acceptance criteria, status hygiene, and querying Jira. The same ideas apply to Linear, Azure Boards, or GitHub Projects.
+Turning a vague ask into a clean plan is one of the highest-leverage uses of AI for an EM. This guide covers epics, tickets, acceptance criteria, status hygiene, and querying Jira. It covers both **Jira Cloud** and **Jira Data Center** (self-hosted), which differ in a few places that trip up AI-generated queries and scripts. The same ideas apply to Linear, Azure Boards, or GitHub Projects.
 
 ## When to use it
 
@@ -90,15 +90,52 @@ project = {{KEY}} AND status = "In Progress" AND updated <= -7d ORDER BY updated
 project = {{KEY}} AND sprint in openSprints() AND assignee IS EMPTY
 -- Recently done, for status reports
 project = {{KEY}} AND statusCategory = Done AND resolved >= -7d ORDER BY resolved DESC
--- Security-labeled work not in an epic
-project = {{KEY}} AND labels = security AND "Epic Link" IS EMPTY
+-- Carryover: unfinished work in the sprint that just closed
+project = {{KEY}} AND sprint in closedSprints() AND sprint in openSprints() AND statusCategory != Done
+-- Labeled work not in an epic (Jira Cloud)
+project = {{KEY}} AND labels = {{label}} AND parent IS EMPTY AND issuetype != Epic AND issuetype not in subTaskIssueTypes()
+-- Labeled work not in an epic (Jira Data Center)
+project = {{KEY}} AND labels = {{label}} AND "Epic Link" IS EMPTY
 ```
 
-(Field names like `"Epic Link"` vary by Jira version and config. Newer Jira Cloud uses `parent`.)
+When you ask AI for JQL or a script, **tell it which Jira you're on.** Models mix the two up constantly.
+
+## Jira Cloud vs Jira Data Center
+
+| | Jira Cloud | Jira Data Center (self-hosted) |
+|---|---|---|
+| Epics in JQL | `parent = {{EPIC-KEY}}` (Epic Link was replaced by Parent) | `"Epic Link" = {{EPIC-KEY}}` |
+| Project types | Team-managed and company-managed; fields and workflows differ between them | Company-managed style only |
+| REST API | `/rest/api/3/` (rich text in Atlassian Document Format); search moved to `/rest/api/3/search/jql` with token-based paging | `/rest/api/2/` (plain text or wiki markup in descriptions); `/rest/api/2/search` with `startAt` paging |
+| Auth for scripts | Your email + an API token (Basic auth), or OAuth apps | Personal access token (Bearer header), created in your profile |
+| Built-in AI | Atlassian Rovo (summaries, natural-language search, agents), if your admin enabled it | No Rovo. Use an external AI tool with exports or a script |
+| Connectors for AI tools | Atlassian's remote MCP server and vendor connectors usually target Cloud | Often needs a self-hosted MCP server or your own script, and network access to your instance |
+
+Tips:
+
+- **Put your setup in your context pack:** "Jira Data Center 9.x, company-managed projects, custom field `Team` = customfield_12345." It saves a round of broken queries.
+- **Team-managed projects (Cloud)** may not have the fields AI expects, like story points or a shared sprint. Check fields before bulk work.
+- **Custom field IDs differ per instance.** Ask the AI to read field metadata first (`/rest/api/{{2 or 3}}/field`) instead of guessing IDs.
+- **Data Center is on a sunset path.** Atlassian has announced the end of Data Center sales and support on a multi-year timeline. If a migration to Cloud is coming, prefer scripts and queries that are easy to port, and check [Atlassian's current dates](https://www.atlassian.com/migration) before planning around them.
+
+### Rovo prompts (Jira Cloud)
+
+If your company has Rovo enabled, you can do some of this inside Jira without exporting anything:
+
+```text
+Summarize this sprint for my director: what was completed, what's carrying over,
+and what's blocked, grouped by epic. Link each issue. Don't estimate dates.
+```
+
+```text
+Find issues in {{project}} that look like duplicates of {{KEY}} and list why each matches.
+```
+
+Rovo sees what you can see in Atlassian, so the [Security & privacy](../01-security-and-privacy/) rules about forwarding summaries still apply.
 
 ## Bulk changes with an agent or script
 
-Agentic tools with a Jira connector (or a small script on the Jira REST API) can create tickets, move statuses, and fix fields in bulk. Rules:
+Agentic tools with a Jira connector (Claude, Codex, or Gemini with an Atlassian MCP server, Rovo agents on Cloud, or a small script on the Jira REST API) can create tickets, move statuses, and fix fields in bulk. Rules:
 
 - **Dry run first:** have it print the exact changes (key, field, old → new) before it does anything.
 - **Small batches:** 10-20 at a time, then check.
@@ -120,3 +157,4 @@ Agentic tools with a Jira connector (or a small script on the Jira REST API) can
 - [ ] Security, observability, and docs work is explicit, not hidden
 - [ ] Team reviewed and estimated in refinement
 - [ ] Bulk changes were dry-run and labeled
+- [ ] Queries and scripts match my Jira (Cloud or Data Center)

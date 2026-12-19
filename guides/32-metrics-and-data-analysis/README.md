@@ -1,6 +1,34 @@
 # 32 · Metrics & data analysis
 
-EMs are asked for numbers constantly: delivery, reliability, security posture, hiring, budget. You don't need to be a data analyst anymore. AI tools that can run code on a CSV (code-interpreter style tools, or an agentic coding tool) can clean, analyze, and chart data in minutes. The hard parts that remain yours: choosing the right metric, checking the method, and not misusing the result.
+EMs are asked for numbers constantly: delivery, reliability, security posture, hiring, budget. You don't need to be a data analyst anymore. AI tools that can run code on a CSV (code-interpreter features in Claude, ChatGPT, or Gemini, or an agentic coding tool like Claude Code, Codex, or Gemini CLI) can clean, analyze, and chart data in minutes. The hard parts that remain yours: choosing the right metric, checking the method, and not misusing the result.
+
+## What your director will actually ask for
+
+Most director reporting boils down to **engineering signals from Jira and GitHub**, plus the narrative around them: wins and losses, risks, blockers, help needed, and people to praise. The full update format is in [Reporting to your director](../03-reporting-to-your-director/). This guide covers the numbers part.
+
+A small, stable set of signals beats a big dashboard. Start with these and report them the same way every week, so trends mean something:
+
+| Signal | Source | Definition (write yours down) |
+|---|---|---|
+| Throughput | Jira | Stories/bugs moved to Done in the period, grouped by epic |
+| Cycle time | Jira | Median days from In Progress to Done |
+| Carryover | Jira | Items in the sprint at start that weren't Done at end |
+| Blocked work | Jira | Items in Blocked (or flagged) for more than {{N}} days |
+| PRs merged | GitHub | Merged PRs across team repos in the period |
+| PR time to first review | GitHub | Median hours from PR opened (ready for review) to first review |
+| PR time to merge | GitHub | Median hours from opened to merged |
+
+A sanitized example of what this looks like in an update:
+
+```markdown
+**Engineering signals** (2 weeks, Jira + GitHub)
+- Throughput: 14 stories, 6 bugs (last period: 12 / 9). Most in the SSO and audit epics.
+- Cycle time: 3.1 days median (last: 2.4). Driven by 4 SSO stories blocked on a vendor.
+- PRs: 41 merged · first review 5h median (last: 7h) · merge 1.2 days median.
+- Carryover: 4 items, all SSO.
+```
+
+Notice the pattern: number, comparison, and one clause of *why*. The why is your job, not the model's.
 
 ## Useful EM metrics
 
@@ -24,6 +52,17 @@ DORA metrics and the SPACE framework are good starting lenses. Prefer team-level
 6. **Interpret** with context the data doesn't have.
 
 ## Prompts
+
+### Weekly engineering signals
+
+```text
+Attached are a Jira export (CSV) and a GitHub merged-PR export (JSON) for {{date range}},
+plus last period's numbers: {{paste}}. Using code, compute these signals exactly as
+defined: {{paste your definitions table}}. Report each with last period's value and the
+change. Flag any data quality issues (missing resolved dates, PRs without reviews, bots).
+Team-level only; don't break anything down by person. Don't explain the changes; list
+the 3 biggest changes so I can add the why.
+```
 
 ### Analyze a CSV
 
@@ -71,7 +110,8 @@ Include: data source, start and end events, exclusions, and known gaming risks.
 
 ## Checklist
 
-- [ ] Started from a question
+- [ ] Started from a question (or from the signals my director asks for)
+- [ ] Same definitions as last period, so the trend is real
 - [ ] Math done in code, spot-checked
 - [ ] Definitions written down
 - [ ] Team-level, not individual surveillance

@@ -1,6 +1,6 @@
 # 01 · Security & privacy
 
-Engineering managers handle two of the most sensitive kinds of data in a company: **people data** (performance, compensation, health, leave, conflicts) and **technical data** (source code, vulnerabilities, incidents, customer details, credentials). This guide is written from a cybersecurity EM's point of view. Read it before the people guides and before building any bot or dashboard.
+Engineering managers handle two of the most sensitive kinds of data in a company: **people data** (performance, compensation, health, leave, conflicts) and **technical data** (source code, vulnerabilities, incidents, customer details, credentials). This guide applies to every EM, whatever your team builds, and it was written by a security EM, so it errs on the careful side. Read it before the people guides and before building any bot or dashboard.
 
 ## The one rule
 
@@ -10,12 +10,18 @@ Everything below is how to apply that rule in practice.
 
 ## 1. Know your approved tools and data classes
 
+**AI policies vary enormously between companies.** Some let you use almost any model for almost any work, with token quotas as the main limit. Others approve a single enterprise tool for a few data classes and block the rest. Neither tells you what *your* company allows, and a permissive policy today can tighten after one incident. Read your own policy, and re-check it when you adopt a new tool or connector.
+
 Find out, in writing, from security/legal/IT:
 
 - Which AI tools are approved (enterprise tenants, not personal accounts).
 - Which **data classifications** each tool is approved for (e.g. Public, Internal, Confidential, Restricted).
 - Whether prompts are retained, used for training, or reviewed by the vendor. Enterprise plans usually differ from consumer plans here.
 - Whether connectors (Jira, Slack, GitHub, Drive) are allowed, and with what scopes.
+- Whether the AI built into your existing apps (Slack AI, Atlassian Rovo, Notion AI, and similar) is turned on, and what data it can see. These features often inherit the app's permissions, so they can surface anything you can read.
+- Whether there are usage quotas or budgets, and who to ask when a real project needs more.
+
+**Even under a permissive policy,** the habits in this guide still matter: people data is still legally protected, secrets still leak, and prompt injection doesn't care what your policy allows. "Allowed" means you may use the tool, not that every use is wise.
 
 Keep a small table for yourself:
 

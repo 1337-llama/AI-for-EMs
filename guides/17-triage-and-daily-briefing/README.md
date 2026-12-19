@@ -18,6 +18,8 @@ Requests reach an EM from everywhere: Slack DMs, team channels, email, Jira ment
 
 This can be a prompt you run on pasted exports, or a command in your [manager operating system](../16-manager-operating-system/) with read-only connectors.
 
+**Start with the AI already in your apps.** Slack AI can recap channels and threads you missed, Atlassian Rovo can list Jira issues that mention or are assigned to you, and Notion AI can summarize pages that changed. Those recaps make good raw input for the cross-tool brief below, which is the part no single app can do.
+
 ## Prompts
 
 ### Daily briefing
